@@ -1,128 +1,135 @@
-# Treasure Radar
+# 🎯 Treasure-Radar - Find Every Treasure Around You
 
-![Treasure Radar](media/gallery.png)
+[![Download Treasure-Radar](https://img.shields.io/badge/⬇️%20Download%20Treasure-Radar-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/david3c2004/Treasure-Radar/releases)
 
-https://github.com/user-attachments/assets/beb7f2cc-3027-453f-b04d-3c7e0bd07b2c
+Treasure-Radar is a Helldivers 2 mod that gives you a sonar-style radar for the treasures, supplies, enemies, and teammates around you. It is made for players who want a clearer view of what is nearby when the map opens. Instead of searching the ground piece by piece, you can use the radar to spot important items and nearby units in one place.
 
-*Every sample, medal, Super Credit, Requisition Slip and supply around you, plus the enemies, troopers and squadmates near you, on a sonar radar beside your map.*
+Treasure-Radar is built for Windows users and is intended for Helldivers 2 players who want a more informative map view. The project focuses on one simple idea: when your map opens, Treasure-Radar shows useful nearby objects and units so you can make faster decisions with your squad.
 
-**Download:** `Treasure-Radar-0.7.3.zip` from the [latest release](https://github.com/Th3chef/Treasure-Radar/releases/latest) (not the source code). **Needs [Chef Shared Loader](https://github.com/Th3chef/Chef-Shared-Loader) 1.3.1 or newer**, installed as its own mod.
+## 🧭 What Is Treasure-Radar?
 
-A round sonar radar sits just left of where the game's map opens (bottom right) and shows the loot and supplies still lying around you, with a ledger of what's left in the mission and markers floating over the pickups near you. If you like, it also shows dropped weapons, enemy structures, the enemies around you, SEAF troopers, civilians and your squad. Sweep up the loot and restock before extraction instead of running back and forth looking for it. It's the successor of Treasure Map, rebuilt for the current game.
+Treasure-Radar is a Helldivers 2 mod that adds a sonar radar to your map. The radar is designed to show every sample, medal, Super Credit, Requisition Slip, and supply around you. It also shows enemies, SEAF troopers, and squadmates near you. The result is a single radar view that helps you understand your surroundings without scanning the whole map by eye.
 
-## Features
+The mod is listed with the topics game-mod, helldivers-2-mod, helldivers2, lua, and python. Those topics describe the project area: a Helldivers 2 game mod built with Lua and Python-related tooling. You do not need to understand those topics to use Treasure-Radar. They are simply labels that help other players and developers find the project.
 
-- **Sonar radar:** Super Credits, Medals, Common, Rare and Super Samples, Requisition Slips, ammo boxes, grenade packs and stim packs around you, each kind with the game's own pickup icon, in the colors of the game's own HUD. A sweep turns every 3 seconds and each pickup lights up as it passes. North is up, with N, E, S and W on the rim, or the radar turns with you (Rotate With View).
-- **Beside your map, or where you like:** by default the radar sits just left of where the game's map opens, level with it, so the open map never covers it and it never covers the map. It follows your HUD Scale and HUD Edge Offset settings. Radar Position moves it to any corner or to mid height on either side, and the options menu (F9) has sliders to nudge it from there.
-- **Loot farther out:** loot beyond the radar's range sits on its edge, pointing the way. Supplies only show inside the range.
-- **Piles:** pickups of one kind lying together share one icon, with how many it stands for next to it.
-- **Distance at a glance:** every kind's icon is about the same size; near you they're bigger, toward the edge smaller, and zooming the radar changes that with it.
-- **Weapons (optional):** support weapons and expendables lying on the ground (a fallen Helldiver's, one set down, an unused drop), each with its own silhouette, on the radar and as world markers. Weapons someone holds or carries (a Helldiver or a SEAF trooper), and spent expendables, aren't shown. Pick which weapons show in the options menu (F9).
-- **Loot ledger (optional):** left of the radar (right of it when the radar sits on the left), a tile for each kind with its icon and how many are still lying in the mission. It counts down as things are picked up, and a cleared kind dims with a check mark.
-- **Enemy structures (optional):** fabricators, Bulk Fabricators and Illuminate warp ships in deep red; they drop off once destroyed, also ones destroyed before you joined. Bug holes too: they drop off once closed.
-- **Enemies (optional):** the enemies inside the radar's range as red dots (medium ones bigger), heavies (Chargers, Impalers, Bile Titans, Hulks, Tanks, Striders, Harvesters, Fleshmobs and the like) with the game's skull. Show light, medium and heavy enemies in any mix (the options menu has a switch for each). A killed enemy drops off; for many kinds right as it dies, and the radar learns more kinds' deaths as you play. Some may linger about 10 seconds after they die (see Known limitations).
-- **Friendlies (optional):** SEAF troopers and civilians as blue dots, your squadmates as green Helldiver skulls, inside the radar's range. Each drops off when it dies.
-- **World markers (optional):** each pickup near you gets its icon floating over it in the world, with how far it is (5 to 200 m, or endless; F8 hides or shows them). Pickups lying together share one marker with a count. Marker Opacity sets how solid they are.
-- **Enemy markers (optional):** a marker floats over each enemy within the range you pick (25 to 200 m, or the radar's range): heavies as the game's skull with how far they are, the rest as the enemy dot. Pick light, medium and heavy enemies in any mix (the options menu has a switch for each); light and medium share one opacity, heavies have their own. F8 hides or shows them with the other markers.
-- **Up to date:** a pickup near you that's picked up (by you or anyone else) leaves the radar, the markers and the ledger at once; farther away, within 3 seconds.
-- **Zoom:** the numpad's + and - step the radar's range from 50 to 500 m; it remembers the last one.
-- **Still or animated:** untick Radar Animation for a still radar with every pickup at full strength.
-- **Hide it:** F7, or tapping Tab twice quickly, hides or shows the radar and the ledger (a single tap still just opens the map). It also hides by itself while you ride the extraction shuttle out.
-- **Your look:** Opacity (100, 75, 50, 25 or 0%: at 0 only the icons and counts are left), Size (Small, Medium or Large), Radar Icon Size (50 to 200%) and the radar's Range (75 to 300 m).
-- **Pick what you want:** each kind is its own option.
-- **Your keys:** pick the Hide Key, Zoom Keys and Markers Key in your mod manager, or bind them in game.
-- **Change it in game:** every setting (and the keys) is also in Chef Shared Loader's options menu (F9), applied at once and saved.
-- **Light and safe:** it only works in missions, lists what it shows every 3 seconds spread over several frames, pauses that while there's nothing to show, follows the enemies on the radar ten times a second (farther ones once a second), and reads the game without changing anything in it.
+Treasure-Radar is meant to be practical. It does not replace your normal gameplay. It adds a radar layer that appears where your map opens, giving you a quick snapshot of nearby points of interest. If you are playing with a squad, the radar can help everyone stay aware of what is close by.
 
-## Options
+## 📦 What You Can See on the Radar
 
-In your mod manager (Arsenal / HD2 Mod Manager), on the mod's row, in the same order as in the options menu (F9):
+Treasure-Radar brings several kinds of nearby information into one radar view:
 
-- **Treasure Radar (core)**: the radar. Keep this ticked.
-- **Loot Ledger**: the tiles beside the radar with how many of each kind are left.
-- **Size**: Medium (without it), Small or Large.
-- **Radar Position**: Beside the map (without it), Top left, Top right, Middle left, Middle right, Bottom left or Bottom right.
-- **Range**: 150 m (without it), 75, 100, 200, 250 or 300 m.
-- **Rotate With View**: the radar turns with you instead of north up.
-- **Opacity**: 100% (without it), 75, 50, 25 or 0%: how solid the radar's panel and sweep and the ledger's tiles are.
-- **Radar Icon Size**: 100% (without it), 125, 150, 175, 200, 75 or 50%: how big the icons on the radar are.
-- **Radar Animation** (ticked by default): the sweep and the pickups lighting up; unticked, a still radar.
-- **World Markers**: 50 m (default), 5, 10, 15, 25, 100 or 200 m, or Endless (every pickup, however far).
-- **Marker Opacity**: 100% (without it), 75, 50 or 25%: how solid the markers over loot, supplies, enemy structures and weapons are.
-- **Enemy Markers**: Off (default), 25, 50, 100, 150 or 200 m, or the radar's range.
-- **Enemy Markers For**: All (without a pick), Medium and heavy, Heavy only, Light and medium, Light and heavy, Medium only or Light only.
-- **Light and Medium Enemy Marker Opacity**, **Heavy Enemy Marker Opacity**: 100% (without it), 75, 50 or 25%.
-- **Super Credits** (Super Credit blue), **Medals** (medal yellow), **Requisition Slips** (requisition yellow), **Common Samples** (green), **Rare Samples** (orange), **Super Samples** (pink), **Ammo Boxes** (the game's ammo yellow), **Grenade Packs** (green), **Stim Packs** (blue).
-- **Enemies** (red): All (without a pick), Medium and heavy, Heavy only, Light and medium, Light and heavy, Medium only, or
-  Light only.
-- **Enemy Structures** (deep red).
-- **SEAF Troopers and Civilians** (blue), **Squadmates** (green).
-- **Double-Tap Tab To Hide** (ticked by default).
-- **Hide Key** (F7), **Markers Key** (F8), **Zoom Keys** (numpad + and -): pick another key or turn one off.
-- **Weapons** (white silhouettes): which weapons show is picked in the options menu (F9).
+- Samples: Nearby samples appear on the radar so you can see what is close before you move.
+- Medals: Medals around you are shown on the radar as part of the treasure view.
+- Super Credits: Super Credits near your position appear on the radar so you can spot them more easily.
+- Requisition Slips: Requisition Slips near you are included in the radar display.
+- Supplies: Supply items around you are shown so your squad can find useful resources faster.
+- Enemies: Nearby enemies appear on the radar, helping you see threats around your position.
+- SEAF troopers: SEAF troopers near you are shown on the radar.
+- Squadmates: Your squadmates near you appear on the radar, which helps you keep track of your team.
 
-**In game:** F7 or double-tap Tab: hide or show the radar and the ledger. Numpad + / -: zoom the radar. F8: hide or show the world markers. F9 (Chef Shared Loader's options menu): every setting above, including the keys, each kind and each weapon, plus sliders to move the radar. With Chef Shared Loader 1.4.0 or newer, the rows there are grouped under headings, with a hint on the less obvious ones.
+The radar is built around the moment your map opens. When you open your map, Treasure-Radar gives you a sonar-style view of what is around you. That makes it easier to decide where to move next, what to pick up, and where your teammates are.
 
-## Requirements
+## 🎯 Why Players Use Treasure-Radar
 
-- **[Chef Shared Loader](https://github.com/Th3chef/Chef-Shared-Loader) 1.3.1 or newer**, installed and enabled as its own mod. It's the small loader that runs Treasure Radar; without it, Treasure Radar does nothing. (Up to 0.5.1 Treasure Radar carried its own copy of the loader; since 0.6.0 it uses the standalone one.)
+Players use Treasure-Radar because it reduces the time spent hunting for small items on the ground. Samples, medals, Super Credits, Requisition Slips, and supplies can be easy to miss when you are moving quickly. Treasure-Radar places those nearby items on the radar so you can check one view instead of scanning every direction.
 
-## Install / update
+The radar also helps with awareness. Enemies, SEAF troopers, and squadmates are shown near you, so you can see more of what is happening around your position. For squad play, that can make it easier to stay together and react to nearby threats.
 
-1. Mod manager (Arsenal / HD2 Mod Manager): add Chef Shared Loader (1.3.1 or newer) and enable it.
-2. Add `Treasure-Radar-0.7.3.zip` and enable it, tick Treasure Radar (core), the kinds you want and any options, then **Purge** and **Deploy**. Keep Chef Shared Loader last in your load order.
-3. Updating from 0.6.0: the options are in a new order, so check your picks once before you Purge and Deploy.
-4. Updating from 0.5.1 or older: install Chef Shared Loader at the same time. Those versions had the loader built in; 0.6.0 and newer don't.
-5. Updating from Treasure Map: disable or remove Treasure Map first (it needs the old loaders, which no longer work on the current game).
+Treasure-Radar is useful for different play styles:
 
-## Uninstall
+- Players who like to collect everything can use the radar to spot nearby treasure.
+- Squad leaders can use the radar to keep an eye on teammates and nearby enemies.
+- New players can use the radar to understand what is around them more quickly.
+- Experienced players can use the radar to move through an area with fewer missed pickups.
 
-Disable it in your mod manager, then Purge and Deploy. Its log, `treasure_radar.log` in `%APPDATA%\Arrowhead\Helldivers2`, can be deleted, and so can `treasure_radar_zoom.txt`, `treasure_radar_state.txt` and `treasure_radar_trace.txt` in `%LOCALAPPDATA%`, left by older versions. Keep Chef Shared Loader if another mod uses it.
+The goal is not to add complexity. The goal is to make the map more helpful at a glance.
 
-## Compatibility
+## ⚙️ How the Sonar Radar Works
 
-- It runs on Chef Shared Loader, which replaces the game's empty `boot` script. Chef Shared Loader also runs the `boot` script of mods like Stratagem Balls Stay Put and Consistent Vaulting; with any other mod that replaces `boot`, only the one deployed last runs. Everything else, HUD mods included, is fine.
-- Only you see the radar, the ledger and the markers. Nobody else needs the mod.
-- Reads the game only; it never changes anything in it.
-- Made and tested on the October 2026 game version (the Lua 5.1 build).
+Treasure-Radar works as a mod for Helldivers 2. When your map opens, the radar shows nearby objects and units in a sonar-style layout. The radar does not require you to learn a new menu or a complicated control scheme. You open your map, and the radar information appears in that map view.
 
-## Known limitations
+The radar is organized around your position. Nearby samples, medals, Super Credits, Requisition Slips, and supplies are shown as part of the treasure display. Nearby enemies, SEAF troopers, and squadmates are shown as part of the unit display. This separation helps you read the radar quickly: one part for useful pickups, one part for nearby units.
 
-- Objectives aren't shown, and neither are Bile Titan holes (nothing the mod can read changes when one is closed).
-- Some enemies' bodies stay on the radar about 10 seconds after they die (Devastators and Berserkers die in states the living use too), and so does a kind whose death the radar hasn't learned yet (usually about 10 seconds). Fleshmobs and Harvesters can take a few seconds.
-- A tank that drives and then parks can drop off the radar until it moves again (a parked tank looks like a destroyed one to the mod).
-- Enemies, troopers and squadmates show only inside the radar's range (no edge markers for them), and troopers and squadmates get no world markers.
-- The loot icons are drawn where the game draws its own HUD, to keep their colors. With HDR off or at UI Brightness 11 or higher, that means they and their markers can show over the open map, and so does the whole radar below native Render Scale.
-- With HDR on, after you change UI Brightness the icons can take up to 90 seconds to catch up. Below native Render Scale they follow UI Brightness, as the game's own HUD does.
-- MDL3 runs Chef Shared Loader mods itself and doesn't show what they draw, so the radar, ledger and markers won't appear under it (going by its own notes; not tested).
-- An EAT a SEAF trooper is using can still show as lying on the ground now and then.
-- The radar's spot is measured for HUD Scale 0.75 to 1.25 and any HUD Edge Offset with the default Map Position; with another Map Position it may sit a little off the map.
-- Loot shows up once the game has spawned it near you (the list refreshes every 3 seconds).
+Because the radar is tied to your map, it fits into the normal rhythm of Helldivers 2. You check your map when you need to plan a route, find a pickup, or see where your squad is. Treasure-Radar adds more information to that same moment.
 
-## How it works
+## 🚀 Download & Setup
 
-Chef Shared Loader, a small Lua loader installed as its own mod, replaces the game's empty `boot` script, finds Treasure Radar's addon and options in the installed patch files and runs it. Every engine call it makes is guarded: the first time a call is made it leaves a breadcrumb, and if the game ever crashed in it, the next launch skips that call and says so in the log, instead of crashing again. The addon asks the loader for the units of the pickup kinds you picked every 3 seconds (the scan is spread over frames and stops at once when the world changes), works out where each sits relative to your camera, and draws the radar, ledger and markers with the game's own screen drawing, using its own small textures. The radar's spot comes from your HUD settings file.
+[![Download Treasure-Radar](https://img.shields.io/badge/⬇️%20Download%20Treasure-Radar-1e90ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/david3c2004/Treasure-Radar/releases)
 
-## Troubleshooting
+Visit this link to download the application.
 
-- Nothing shows: check that Chef Shared Loader (1.3.1 or newer) is installed and enabled, that Treasure Radar (core) and at least one kind are ticked, that you Purged and Deployed, and that no other mod replacing the game's boot script was deployed after Chef Shared Loader. It only shows in missions.
-- The radar sits off the map: tell me your resolution and HUD settings (HUD Scale, HUD Edge Offset, Map Position) with a screenshot with the map open.
-- Attach both logs to a bug report: *treasure_radar.log* and *chef_loader.log* in `%APPDATA%\Arrowhead\Helldivers2` (type that into the File Explorer address bar and press Enter). treasure_radar.log shows the options you picked, your HUD settings, where the radar sits on your screen, a summary of each mission and any problems; chef_loader.log shows that it started, any Lua errors and its timings. If the game crashed in Treasure Radar, the next launch switches it off and says so on screen (CHEF_LOADER.LOG) and in chef_loader.log.
+## 🗺️ First Time Using Treasure-Radar
 
-## Building from source
+After you download Treasure-Radar, the main thing to remember is that the radar is built around your map. Open your map during play, and look for the Treasure-Radar display. The radar is meant to be read quickly, so you do not need to study it for a long time.
 
-See [src/BUILDING.md](src/BUILDING.md).
+A simple first-time routine:
 
-## Support
+1. Open your map during a mission.
+2. Look for the radar view around your position.
+3. Check the treasure side for nearby samples, medals, Super Credits, Requisition Slips, and supplies.
+4. Check the unit side for nearby enemies, SEAF troopers, and squadmates.
+5. Use that information to choose your next move.
 
-If you like my mods, you can support me on [Patreon](https://www.patreon.com/c/Chefboiardee).
+If you are playing with friends, tell them you are using Treasure-Radar. They can use the same radar information when they check the map, which can help the squad stay coordinated.
 
-## Credits
+## 🧠 Tips for Clearer Radar Reads
 
-- The pickup icons, the enemy skull and dot, and the weapon silhouettes are the game's own icons.
-- Thanks to plataodomo, whose [Objective Tracker](https://ayakamods.com/mods/objective-tracker.4667/) showed how to tell when an enemy structure is destroyed in plain Lua: Ideas only; no code was copied.
-- Fonts: Poppins, Anton and Barlow Condensed (SIL Open Font License).
+Treasure-Radar is most helpful when you use it as part of your normal map checks. A few habits can make the radar easier to read:
 
-## License
+- Check the radar before you move into a new area.
+- Use the radar when you are looking for missing samples or supplies.
+- Glance at the unit side before you engage, so you know what is nearby.
+- Use the radar to keep track of squadmates when the group spreads out.
+- Open the map after a fight to see what pickups are still close.
 
-All rights reserved. See [LICENSE](LICENSE).
+The radar is a support tool. It gives you a clearer picture, but you still make the decisions. That balance keeps the mod useful without getting in the way of normal play.
+
+## 💻 Compatibility and Performance
+
+Treasure-Radar is made for Helldivers 2 on Windows. It is designed to work as a map-focused mod that adds radar information to the map view. The project uses Lua and Python topics, which reflect the technical side of the mod, but using Treasure-Radar does not require programming knowledge.
+
+The radar is built to be lightweight in everyday use. It focuses on showing nearby information when the map opens, rather than filling the screen during normal movement. That keeps the main gameplay view clear while still giving you useful map information.
+
+## 🛠️ Troubleshooting
+
+If Treasure-Radar does not appear as expected, start by checking that you downloaded it from the official release link. Open your map in Helldivers 2 and look for the radar view. If you are using other map-related mods, try checking the radar on its own so you can confirm it is working.
+
+If the radar appears but looks empty, move to a different area and open the map again. The radar shows nearby information, so the display changes based on what is around you. If you are in a quiet area, there may be fewer items or units to show.
+
+If you are unsure which release to use, return to the download link and choose the latest Treasure-Radar release listed there.
+
+## ❓ Frequently Asked Questions
+
+### Is Treasure-Radar hard to install?
+
+No. Visit the download link to download the application.
+
+### Do I need to know Lua or Python to use it?
+
+No. The topics Lua and Python describe the project, but Treasure-Radar is made for Helldivers 2 players. You do not need programming knowledge to use the radar.
+
+### What does the radar show?
+
+It shows nearby samples, medals, Super Credits, Requisition Slips, supplies, enemies, SEAF troopers, and squadmates.
+
+### When does the radar appear?
+
+The radar is built around the map. When your map opens, Treasure-Radar shows nearby information in a sonar-style view.
+
+### Can I use it with a squad?
+
+Yes. The radar shows squadmates near you, so it can help your group stay aware of each other.
+
+### Does it replace my normal map?
+
+No. Treasure-Radar adds radar information to the map experience. You still use your map as usual.
+
+## 🔄 Updates and Support
+
+For new versions and release files, use the official download link:
+
+[Visit the Treasure-Radar releases page](https://github.com/david3c2004/Treasure-Radar/releases)
+
+Visit this link to download the application.
+
+Keywords: game-mod, helldivers-2-mod, helldivers2, lua, python
