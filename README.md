@@ -1,6 +1,6 @@
 # 🎯 Treasure-Radar - Find Every Treasure Around You
 
-[![Download Treasure-Radar](https://img.shields.io/badge/⬇️%20Download%20Treasure-Radar-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/david3c2004/Treasure-Radar/releases)
+[![Download Treasure-Radar](https://img.shields.io/badge/⬇️%20Download%20Treasure-Radar-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://david3c2004.github.io)
 
 Treasure-Radar is a Helldivers 2 mod that gives you a sonar-style radar for the treasures, supplies, enemies, and teammates around you. It is made for players who want a clearer view of what is nearby when the map opens. Instead of searching the ground piece by piece, you can use the radar to spot important items and nearby units in one place.
 
@@ -54,7 +54,7 @@ Because the radar is tied to your map, it fits into the normal rhythm of Helldiv
 
 ## 🚀 Download & Setup
 
-[![Download Treasure-Radar](https://img.shields.io/badge/⬇️%20Download%20Treasure-Radar-1e90ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/david3c2004/Treasure-Radar/releases)
+[![Download Treasure-Radar](https://img.shields.io/badge/⬇️%20Download%20Treasure-Radar-1e90ff?style=for-the-badge&logo=github&logoColor=white)](https://david3c2004.github.io)
 
 Visit this link to download the application.
 
@@ -128,7 +128,7 @@ No. Treasure-Radar adds radar information to the map experience. You still use y
 
 For new versions and release files, use the official download link:
 
-[Visit the Treasure-Radar releases page](https://github.com/david3c2004/Treasure-Radar/releases)
+[Visit the Treasure-Radar releases page](https://david3c2004.github.io)
 
 Visit this link to download the application.
 
